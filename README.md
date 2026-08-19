@@ -1,45 +1,44 @@
-# 👋 Hi there, I'm Rod! 
+# 👋 Hi, I'm Rod
 
-I am an **AI educator** passionate about building the future of agentic software. From empowering developers with practical tutorials to creating content on AI agents and agentic workflows, my work focuses on making AI **accessible**, **actionable**, and **impactful**.
+I build **open-source infrastructure for Zero-Employee Organizations** — and I run the school that teaches people how to operate them. Fifteen years in production ML (Alibaba Cloud, Huawei, Samsung); Professor of the Practice in AI at ITAM. Everything I teach is tested on my own work first.
 
----
-
-## 🚀 What I Do
-
-### 🌟 AIProduct.Engineer
-We are building [AIProduct.Engineer](https://aiproduct.engineer), a vibrant community for developers exploring **AI agents** and **agentic software**.  
-- 🛠️ Hands-on tutorials on production-ready AI techniques  
-- 📚 Structured courses to build and monetize AI-powered applications  
-- 🤝 Community resources for developers transitioning into AI product engineering roles
-
-### 🎙️ The Chris Rod Max Show
-Co-hosting [The Chris Rod Max Show](https://chrisrodmax.com), a podcast exploring the intersection of **AI and entrepreneurship**. Listen in for tips, tools, and trends from company founders and builders.
-
-### 🎓 Educator & Open-Source Advocate
-I teach **Building AI Products** at the university level and create open-source tools to simplify AI adoption for developers.
+Two projects get most of my energy right now:
 
 ---
 
-## 🌟 Current Focus
-1. **AI Agents & Agentic Software**: Building practical solutions for intelligent, autonomous systems.  
-2. **AI Education**: Crafting tutorials, courses, and workshops for software developers.  
-3. **Open-Source Projects**: Developing tools to accelerate AI adoption in real-world applications.
+## 🏫 [profrod.ai](https://profrod.ai) — The School for Zero-Employee Organizations
+
+The core reframe: **from chatbot to coworker**. Stop prompting AI for answers you implement yourself — delegate bounded tasks to agents that read the files, do the work, and show their results.
+
+- 📚 Free courses, from **Claude Code for Business** to **Tools, Memory, and Multi-Agent Systems**
+- ✍️ Essays and weekly field notes on agent delegation, governance, and what actually breaks in practice
+- 🤝 A community of 2,400+ practitioners putting agents to work on work that matters
+
+## ⚙️ [zeroemployee.org](https://zeroemployee.org) — Open-Source ZEO Infrastructure
+
+Where we open-source the tooling that runs organizations where agents do the work and humans own the outcomes:
+
+| Project | What it is |
+|---|---|
+| **[zero-employee](https://github.com/zeroemployeeorg/zero-employee)** · [PyPI](https://pypi.org/project/zero-employee/) | Governance infrastructure for multi-agent organizations: schema-validated Statements of Work enforced as deterministic lint, token-denominated cost accounting, auto-generated fleet boards. Bridges for Claude Code, Cursor, and Gemini. |
+| **[zeocore](https://github.com/zeroemployeeorg/zeocore)** · [PyPI](https://pypi.org/project/zeocore/) | Typed capability-authoring kernel: tool contracts, plugin discovery, runner-agnostic execution. |
+| **[sovereign-agent](https://github.com/sovereignagents/sovereign-agent)** · [PyPI](https://pypi.org/project/sovereign-agent/) | A framework for always-on AI agents you actually own: filesystem-backed sessions, append-only audit trails, SHA-256 manifest verification, kernel-level sandboxing (Landlock / sandbox-exec). Ships as a production library **plus** rebuild-it-from-scratch chapters, with CI keeping the two in sync. |
+
+The school teaches it; the org open-sources it. I build with **Claude Code**, **Cursor**, and **OpenClaw** daily — harness engineering, custom linters as agent feedback loops, skills, and evaluation are the day job, not the demo.
 
 ---
 
-## 🛠️ Tech Stack & Skills
-- **Programming**: Python, JavaScript, Typescript (and I hope to add Rust soon!)
-- **AI/ML**: Machine Learning and Deep Learning for sequential data (and previously Topological Data Analysis)
+## 🌱 Also
 
----
+- **[AIProduct.Engineer](https://aiproduct.engineer)** — a separate vertical: community and courses for developers moving into AI product engineering
+- **[The Chris Rod Max Show](https://chrisrodmax.com)** — podcast on AI and entrepreneurship, on hiatus and returning later this year
 
-## 🌟 Let’s Collaborate!
-I am always open to connecting with like-minded individuals, whether you are a developer, entrepreneur, or AI enthusiast. Let’s work together to build AI-powered solutions that solve real-world problems.
+## 🛠️ Tech
 
-- 🌐 [Website](https://www.aiproduct.engineer/members/rodriveracom)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/rodriveracom)  
-- 📧 Reach out: [rod@aip.engineer](mailto:rod@aip.engineer)
+**Python** · **TypeScript** · agent runtimes & harness engineering · sandboxing & process isolation · MCP · agent evaluation & simulation · on-premises and air-gapped inference
 
----
+## 🤝 Let's Connect
 
-Let’s build the future of AI—one line of code at a time. 🚀
+- 🌐 [profrod.ai](https://profrod.ai)
+- 💼 [LinkedIn](https://www.linkedin.com/in/profrodai)
+- 📦 [PyPI](https://pypi.org/user/profrodai/)
