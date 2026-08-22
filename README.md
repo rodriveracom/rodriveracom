@@ -1,44 +1,58 @@
-# 👋 Hi, I'm Rod
+# Hi, I'm Rod Rivera.
 
-I build **open-source infrastructure for Zero-Employee Organizations** — and I run the school that teaches people how to operate them. Fifteen years in production ML (Alibaba Cloud, Huawei, Samsung); Professor of the Practice in AI at ITAM. Everything I teach is tested on my own work first.
+I build, operate, and study **Zero Employee Organizations**: organizations in which one human directs fleets of AI agents, while retaining authority, accountability, and ownership of the outcome.
 
-Two projects get most of my energy right now:
+I'm the founder of **[Zero Employee](https://zeroemployee.org)** and the creator and teacher behind **[Prof Rod](https://profrod.ai)**.
 
----
+I've spent 15 years building production machine-learning systems across Alibaba Cloud, Huawei, and Samsung, and I teach AI as a Professor of the Practice at ITAM. Everything I publish begins as operating experience: I build it, use it, document what breaks, and then teach it.
 
-## 🏫 [profrod.ai](https://profrod.ai) — The School for Zero-Employee Organizations
+> **Zero Employee develops the doctrine and ships the infrastructure. Prof Rod teaches it. I build and operate both.**
 
-The core reframe: **from chatbot to coworker**. Stop prompting AI for answers you implement yourself — delegate bounded tasks to agents that read the files, do the work, and show their results.
+## Zero Employee
 
-- 📚 Free courses, from **Claude Code for Business** to **Tools, Memory, and Multi-Agent Systems**
-- ✍️ Essays and weekly field notes on agent delegation, governance, and what actually breaks in practice
-- 🤝 A community of 2,400+ practitioners putting agents to work on work that matters
+**[zeroemployee.org](https://zeroemployee.org)** is the doctrine, community, and open-source ecosystem for building organizations where agents do the work and humans own the outcomes.
 
-## ⚙️ [zeroemployee.org](https://zeroemployee.org) — Open-Source ZEO Infrastructure
-
-Where we open-source the tooling that runs organizations where agents do the work and humans own the outcomes:
-
-| Project | What it is |
+| Project | Role in the ecosystem |
 |---|---|
-| **[zero-employee](https://github.com/zeroemployeeorg/zero-employee)** · [PyPI](https://pypi.org/project/zero-employee/) | Governance infrastructure for multi-agent organizations: schema-validated Statements of Work enforced as deterministic lint, token-denominated cost accounting, auto-generated fleet boards. Bridges for Claude Code, Cursor, and Gemini. |
-| **[zeocore](https://github.com/zeroemployeeorg/zeocore)** · [PyPI](https://pypi.org/project/zeocore/) | Typed capability-authoring kernel: tool contracts, plugin discovery, runner-agnostic execution. |
-| **[sovereign-agent](https://github.com/sovereignagents/sovereign-agent)** · [PyPI](https://pypi.org/project/sovereign-agent/) | A framework for always-on AI agents you actually own: filesystem-backed sessions, append-only audit trails, SHA-256 manifest verification, kernel-level sandboxing (Landlock / sandbox-exec). Ships as a production library **plus** rebuild-it-from-scratch chapters, with CI keeping the two in sync. |
+| **[zero-employee](https://github.com/zeroemployeeorg/zero-employee)** · [PyPI](https://pypi.org/project/zero-employee/) | The governance plane: schema-validated Statements of Work, deterministic policy checks, fleet boards, cost accounting, and organizational receipts. |
+| **[sovereign-agent](https://github.com/sovereignagents/sovereign-agent)** · [PyPI](https://pypi.org/project/sovereign-agent/) | The execution plane: owned agent runtimes with filesystem-backed sessions, append-only audit trails, verifiable manifests, isolation, and runnable teaching chapters. |
+| **[zeocore](https://github.com/zeroemployeeorg/zeocore)** · [PyPI](https://pypi.org/project/zeocore/) | A typed capability kernel for tool contracts, plugin discovery, and runner-independent production workflows. |
+| **[ffmpeg-zeo](https://github.com/zeroemployeeorg/ffmpeg-zeo)** · [PyPI](https://pypi.org/project/ffmpeg-zeo/) | Typed FFmpeg filter graphs for Python applications, command-line tools, and coding agents. |
 
-The school teaches it; the org open-sources it. I build with **Claude Code**, **Cursor**, and **OpenClaw** daily — harness engineering, custom linters as agent feedback loops, skills, and evaluation are the day job, not the demo.
+The governing boundary is simple:
 
----
+> **Zero Employee governs. Sovereign Agent executes. Runtime capacity never creates organizational authority.**
 
-## 🌱 Also
+## Prof Rod
 
-- **[AIProduct.Engineer](https://aiproduct.engineer)** — a separate vertical: community and courses for developers moving into AI product engineering
-- **[The Chris Rod Max Show](https://chrisrodmax.com)** — podcast on AI and entrepreneurship, on hiatus and returning later this year
+**[profrod.ai](https://profrod.ai)** is my educational and media surface for people learning to build and operate with agents.
 
-## 🛠️ Tech
+The central reframe is **from chatbot to coworker**: stop asking AI for answers that you must implement yourself, and start delegating bounded work to agents that can inspect the environment, perform the task, and return evidence.
 
-**Python** · **TypeScript** · agent runtimes & harness engineering · sandboxing & process isolation · MCP · agent evaluation & simulation · on-premises and air-gapped inference
+Prof Rod brings together:
 
-## 🤝 Let's Connect
+- Free courses on agent architecture, tools, memory, multi-agent systems, and organizational governance
+- Practical essays and field notes about delegation, verification, failure, and what survives contact with production
+- A community of more than 2,400 practitioners learning to put agents to work
+- An illustrated universe featuring Prof Rod, Mator, Quackster, and Benu
 
-- 🌐 [profrod.ai](https://profrod.ai)
-- 💼 [LinkedIn](https://www.linkedin.com/in/profrodai)
-- 📦 [PyPI](https://pypi.org/user/profrodai/)
+## Current work
+
+I'm particularly interested in:
+
+- agent runtimes and harness engineering
+- governance for multi-agent organizations
+- verification, evaluation, and receipt-driven work
+- sandboxing, process isolation, and owned infrastructure
+- agent-operated media and production systems
+- on-premises and air-gapped inference
+
+I work primarily in **Python** and **TypeScript**, using tools and runtimes including Claude Code, Codex, Cursor, MCP, and local inference systems.
+
+## Connect
+
+- **Personal:** [rodrivera.com](https://rodrivera.com)
+- **Learn:** [profrod.ai](https://profrod.ai)
+- **Build:** [zeroemployee.org](https://zeroemployee.org)
+- **LinkedIn:** [linkedin.com/in/profrodai](https://www.linkedin.com/in/profrodai)
+- **PyPI:** [pypi.org/user/profrodai](https://pypi.org/user/profrodai/)
