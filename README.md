@@ -1,58 +1,43 @@
-# Hi, I'm Rod Rivera.
+# Rod Rivera
 
-I build, operate, and study **Zero Employee Organizations**: organizations in which one human directs fleets of AI agents, while retaining authority, accountability, and ownership of the outcome.
+I build open-source software for long-running AI agents and teach modern machine learning. I'm a senior engineer at [Rasa](https://rasa.com), a Professor of the Practice in AI at ITAM and the author of [Prof Rod](https://profrod.ai). I have a PhD in machine learning.
 
-I'm the founder of **[Zero Employee](https://zeroemployee.org)** and the creator and teacher behind **[Prof Rod](https://profrod.ai)**.
+I spend a lot of my time thinking about what happens the morning after we leave hundreds of coding agents running overnight. Which ones made progress? Which are waiting for us? If two agents made decisions based on yesterday's version of the same file, whose work needs another look?
 
-I've spent 15 years building production machine-learning systems across Alibaba Cloud, Huawei, and Samsung, and I teach AI as a Professor of the Practice at ITAM. Everything I publish begins as operating experience: I build it, use it, document what breaks, and then teach it.
+## What I'm building
 
-> **Zero Employee develops the doctrine and ships the infrastructure. Prof Rod teaches it. I build and operate both.**
+### [Dostoevsky](https://github.com/rodriveracom/dostoevsky) - Memory and event streams
 
-## Zero Employee
+An agent needs to remember that a decision was made, even after someone reverses it. How do we preserve both decisions while making sure a search for current instructions returns the right one?
 
-**[zeroemployee.org](https://zeroemployee.org)** is the doctrine, community, and open-source ecosystem for building organizations where agents do the work and humans own the outcomes.
+Dostoevsky combines a durable event log, versioned records with lexical search and a workflow store. I'm working on keeping memory use and restart times low as the history grows.
 
-| Project | Role in the ecosystem |
-|---|---|
-| **[zero-employee](https://github.com/zeroemployeeorg/zero-employee)** · [PyPI](https://pypi.org/project/zero-employee/) | The governance plane: schema-validated Statements of Work, deterministic policy checks, fleet boards, cost accounting, and organizational receipts. |
-| **[sovereign-agent](https://github.com/sovereignagents/sovereign-agent)** · [PyPI](https://pypi.org/project/sovereign-agent/) | The execution plane: owned agent runtimes with filesystem-backed sessions, append-only audit trails, verifiable manifests, isolation, and runnable teaching chapters. |
-| **[zeocore](https://github.com/zeroemployeeorg/zeocore)** · [PyPI](https://pypi.org/project/zeocore/) | A typed capability kernel for tool contracts, plugin discovery, and runner-independent production workflows. |
-| **[ffmpeg-zeo](https://github.com/zeroemployeeorg/ffmpeg-zeo)** · [PyPI](https://pypi.org/project/ffmpeg-zeo/) | Typed FFmpeg filter graphs for Python applications, command-line tools, and coding agents. |
+### [Pomar](https://github.com/rodriveracom/pomar) - Isolated environments on Apple Silicon
 
-The governing boundary is simple:
+I want to give each coding agent its own machine, disconnect while it works and come back to the same running session. Pomar uses Apple's virtualisation framework to run isolated Linux environments for coding agents and disposable CI jobs.
 
-> **Zero Employee governs. Sovereign Agent executes. Runtime capacity never creates organizational authority.**
+### Tools I use to keep track of the work
 
-## Prof Rod
+| Project | What it does |
+| --- | --- |
+| [HarnessDoctor](https://github.com/rodriveracom/harnessdoctor) | Shows which Claude Code, Codex and shell sessions in tmux are busy, idle, stuck or waiting for you. |
+| [OpenAgentInbox](https://github.com/rodriveracom/openagentinbox) | Gives each agent an inbox so they can communicate and coordinate themselves. |
+| [OpenPassword](https://github.com/rodriveracom/openpassword) | Lets us grant an agent access to specific operations for a limited time while keeping provider keys on our server. |
 
-**[profrod.ai](https://profrod.ai)** is my educational and media surface for people learning to build and operate with agents.
+I'm also working on **Nonlinear**, where I explore how agents divide a project, review each other's work and bring the changes back together.
 
-The central reframe is **from chatbot to coworker**: stop asking AI for answers that you must implement yourself, and start delegating bounded work to agents that can inspect the environment, perform the task, and return evidence.
+## What I'm trying to find out
 
-Prof Rod brings together:
+- Given the same time and token budget, when does a team of agents outperform a single agent?
+- How much of an improvement comes from the model, and how much comes from changing the tools, memory and control loop around it?
+- If one person can delegate most of an organisation's work to agents, which decisions still need their attention? I started [Zero Employee](https://zeroemployee.org) to investigate that question.
 
-- Free courses on agent architecture, tools, memory, multi-agent systems, and organizational governance
-- Practical essays and field notes about delegation, verification, failure, and what survives contact with production
-- A community of more than 2,400 practitioners learning to put agents to work
-- An illustrated universe featuring Prof Rod, Mator, Quackster, and Benu
+## What I teach
 
-## Current work
+I write [Prof Rod](https://profrod.ai) for aspiring research engineers and scientists.
 
-I'm particularly interested in:
+**[Build Your Always-On AI Agent From Scratch](https://profrod.ai/book)** is my free Python book on how always-on agents use tools, remember past work and recover after interruptions. The [companion notebooks and exercises](https://github.com/profrodai/profrodai-resources) live at [@profrodai](https://github.com/profrodai).
 
-- agent runtimes and harness engineering
-- governance for multi-agent organizations
-- verification, evaluation, and receipt-driven work
-- sandboxing, process isolation, and owned infrastructure
-- agent-operated media and production systems
-- on-premises and air-gapped inference
+---
 
-I work primarily in **Python** and **TypeScript**, using tools and runtimes including Claude Code, Codex, Cursor, MCP, and local inference systems.
-
-## Connect
-
-- **Personal:** [rodrivera.com](https://rodrivera.com)
-- **Learn:** [profrod.ai](https://profrod.ai)
-- **Build:** [zeroemployee.org](https://zeroemployee.org)
-- **LinkedIn:** [linkedin.com/in/profrodai](https://www.linkedin.com/in/profrodai)
-- **PyPI:** [pypi.org/user/profrodai](https://pypi.org/user/profrodai/)
+[Personal site](https://rodrivera.com) * [Research notes](https://www.profrod.ai/notes) * [YouTube](https://youtube.com/@profrodai) * [LinkedIn](https://www.linkedin.com/in/profrodai)
